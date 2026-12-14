@@ -140,7 +140,7 @@ Alice records Http request,payload & response which can be viewed in simple UI (
 
 ## Tip  86 : `provider`
 
-Passing an object/bloc from a parent widget to it's children across the widget tree by passing it through every Widget constructor between parent and the reciever child is hard.
+Passing an object/bloc from a parent widget to it's children across the widget tree by passing it through every Widget constructor between parent and the receiver child is hard.
 
 With `provider` you can easily pass object/bloc from parent to any widget below it in widget tree.
 
@@ -171,7 +171,7 @@ provider: ^4.1.3
   }
 ```
 
-3. Recieve object/model/bloc/ by calling `Provider.of<ObjectType>(context)`
+3. Receive object/model/bloc/ by calling `Provider.of<ObjectType>(context)`
 
 ```dart
 class ScreenC extends StatelessWidget {
